@@ -21,4 +21,4 @@
 	* https://[username].github.io/indian-country-ss18/sites/[folder-name]/[file-name].html
 	
 ### Turn in your work:
-Follow the directions written at https://github.com/msu-anthropology/indian-country-ss18/wiki/"Turning-in-Your-Work"%3A-Create-a-Pull-Request-between-Your-Forked-Repo-and-the-Original-Repo
+Follow the directions written at ["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo](https://github.com/msu-anthropology/indian-country-ss18/wiki/"Turning-in-Your-Work"%3A-Create-a-Pull-Request-between-Your-Forked-Repo-and-the-Original-Repo)
