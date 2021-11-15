@@ -1,6 +1,6 @@
 # Introduction to this Wiki Guide
 
-This guide covers most of the basics one will need to successfully complete their GitHub project in their MSU Anthropology course. The latest Indian Country repository is [Indian Country SS22](https://github.com/msu-anthropology/indian-country-ss22)
+This guide covers most of the basics one will need to successfully complete their GitHub project in their MSU Anthropology course. The latest Indian Country repository is [Indian Country SS22](https://github.com/msu-anthropology/indian-country-ss22).
 
 1. [[Forking a Repository|Forking a Repository]]
 1. [[Cloning a Repository|Cloning a Repository]]
