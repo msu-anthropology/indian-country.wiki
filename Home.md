@@ -1,20 +1,8 @@
 # Introduction to this Wiki Guide
 
-This Wiki covers the basics of using GitHub and HTML to work on a digital project. This information is especially tailored for MSU students working on LEADR projects, such as Indian Country Mapping projects. The latest Indian Country repository is [Indian Country SS22](https://github.com/msu-anthropology/indian-country-ss22).
+This Wiki covers the basics of using GitHub and HTML to work on a digital project. This information is especially tailored towards MSU students working on LEADR projects, such as Indian Country Mapping projects. Check out our table of contents to the right to start learning about how to work with GitHub and HTML.
 
-## GitHub Guides
-* [[Forking a Repository|Forking a Repository]]
-* [[Cloning a Repository|Cloning a Repository]]
-* [[Making Changes Locally|Making Changes Locally]]
-* [[Commit Local Changes|Commit Local Changes]]
-* [[Sync Clone to Original Repo on GitHub's Servers|Sync Clone to Original Repo on GitHub's Servers]]
-* [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]]
-* [[Daily Workflow for editing your repository|Daily Workflow]]
-* [["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo|"Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo]]
-
-## HTML Guides and Tips
-* [[Images with Captions|Images with Captions]]
- * [Example Code Page](https://msu-anthropology.github.io/indian-country/wiki/figure-code.html)
+The latest Indian Country repository is [Indian Country SS22](https://github.com/msu-anthropology/indian-country-ss22).
 
 ## Suggested Text Editors
 * For PC and Mac (highly preferred): [Atom](https://atom.io)
