@@ -7,9 +7,9 @@ The latest Indian Country repository is [Indian Country SS22](https://github.com
 ## Getting Started
 * Get a [GitHub Account](https://github.com/)
 * Download [GitHub Desktop](https://desktop.github.com/)
- * Sign into Desktop using your GitHub Account
+  * Sign into Desktop using your GitHub Account
 * Download a Text Editor (see below)
- * Sign into your text editor with your GitHub Account
+  * Sign into your text editor with your GitHub Account
 
 ## Suggested Text Editors
 * For PC and Mac (highly preferred): [Atom](https://atom.io)
