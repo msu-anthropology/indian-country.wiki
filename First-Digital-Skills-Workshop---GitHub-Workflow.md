@@ -5,8 +5,8 @@ For this project, you and your partner(s) will be creating a code repository tha
 1. Go to [github.com](https://github.com/)
 2. In the search bar at the top-left of the page, enter the name of your repository, which will be something like "**indian-country-ss22**. the last four characters are your semester (Fall(fs) or Spring(ss)), and the year. 
 3. You should be able to click on the repository name to get to its main page where there are 2 especially important tabs:  
-  * <Code>: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
-  * <Wiki>: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
+  * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
+  * **Wiki**: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
     * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country-ss22/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
 4. Fork your repo (**Decide who is partner A and who is(are) partner B**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
   1. (A) In the top right hand corner of the repo, press the Fork button
@@ -14,19 +14,19 @@ For this project, you and your partner(s) will be creating a code repository tha
     * Underneath it will state: forked from msu-anthropology/indian-country-ss20
       * [_Tip: you can click on this to to get back to the original repo_]
 5. (A) The repository owner will add any collaborators (give your group members permission to work in the repo)
-  1. (A) Go to <Settings> (_remember only Partner A will have access to settings_]
-  2. (A) Go to the <Manage access> tab 
+  1. (A) Go to **Settings** (_remember only Partner A will have access to settings_]
+  2. (A) Go to the **Manage access** tab 
   3. (A) Click the green **Add people** button 
   4. (A) Search for your teammate’s GitHub username and add them to your repository.
   5. (B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
-  6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the <collaborator> tab (refresh the page))
+  6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the **collaborator** tab (refresh the page))
 6. (A) The repository owner will then set up GitHub Pages. 
-  1. Go to <Settings> 
-  2. Go to the <pages> tab towards the bottom
+  1. Go to **Settings** 
+  2. Go to the **pages** tab towards the bottom
   3. Change the source from _None_ to _main_
   4. Don’t change anything else, and click the **Save** button. A link should automatically be created for a website showing <u>your</u> forked repository (takes a while to update). It is recommended to put this URL in the description of your repository for easy access. 
 7. (A & B) Both Partners should now clone the new repository to their local computer
-  1. Go to the <Code> tab
+  1. Go to the **Code** tab
   2. Click the green **Code** button and select **Open with GitHub Desktop** 
   3. Follow any prompts to open GitHub Desktop 
 
@@ -47,30 +47,27 @@ Now that each of you have a copy of the repository on your computer, you can sta
 1. Familiarize yourself with Atom
   * Notice that the folders and files are the same here as on GitHub.com
   * Notice the the controls at the bottom right of the application, especially **Fetch** and **Git**. 
-2. Partners A & B will now take turns creating the necessary folders and files under the <Project> tab in the **sites** folder 
+2. Partners A & B will now take turns creating the necessary folders and files under the **Project** tab in the **sites** folder 
+  * (A) Partner A will start by creating the project folder: 
+    1. Right click the AA-template folder – select Duplicate 
+      * <u>Do not delete or rename this folder!</u>
+    2. Give the new folder the name of your project (you can make a temporary title and change it later)
+      * Right click on the new folder, select **rename**
+      * No spaces or capital letters (e.g. Tel el-Amarna = tel-el-amarna)
+      * Must press enter after typing in name
+    3. Click on your new “_project-name_” folder to open it 
+      * Right click on AA-template.html and rename it to _project-name_.html (the same as the folder name)
+      * Should now have two items within _project-name_.html:
+        * img (folder) & _project-name_.html
+          * The **img** folder has a placeholder image in it. 
+    4. Now push these changes using the following directions:
+      * open up the git tab at the bottom right of the window
+      * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
+      * click **Stage All** at the top, next to your unstaged changes
+      * Enter a commit message like “creating project folder”
+      * click the blue **Commit to Master** button
+      * click the **Push** button that appears at the bottom
 
-
-
-(A) Partner A will start by creating the project folder: 
-Right click the AA-template folder – select Duplicate 
-Do not delete or rename this folder!
-Give the new folder the name of your project (can change later)
-Right click on the new folder, select rename
-No spaces or capital letters
-E.g. Tel el-Amarna = tel-el-amarna
-Must press enter after typing in name
-Click on your new “project-name” folder to open it 
-Right click on AA-template.html and rename it to project-name.html (the same as the folder name)
-Should now have two items within project-name folder:
-img (folder) & project-name.html
-The img folder has a placeholder image in it. 
-Now push these changes using the following directions:
-open up the git tab at the bottom right of the window
-Fetch & Pull any changes - There shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull). 
-click Stage All at the top, next to your unstaged changes
-Enter a commit message like “creating project folders”
-click the blue Commit to Master button
-click the Push button that appears at the bottom
 [troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]
 (B) Partner B - editing project-name.html
 In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
