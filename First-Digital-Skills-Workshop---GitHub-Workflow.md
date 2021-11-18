@@ -75,9 +75,9 @@ Now that each of you have a copy of the repository on your computer, you can sta
     2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
       * Notice the <body> section that begins at line 22
       * In the <body> section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
-        * > <h1>Subject Title</h1>
-        * > <h3>Community Name</h3>
-        * >  <h4>Authors</h4>
+        * <code><h1>Subject Title</h1></code>
+        * <code><h3>Community Name</h3></code>
+        * <code><h4>Authors</h4></code>
     3. Partner B will also push their changes in the Git tab:
       * **SAVE!** - git will not notice your changes unless you save them!
       * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
