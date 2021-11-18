@@ -67,39 +67,37 @@ Now that each of you have a copy of the repository on your computer, you can sta
       * Enter a commit message like “creating project folder”
       * click the blue **Commit to Master** button
       * click the **Push** button that appears at the bottom
+        * _[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]_
+  * (B) Partner B will now edit project-name.html
+    1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
+      * Click the Fetch button located at the bottom-right
+      * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
+    2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
+      * Notice the <body> section that begins at line 22
+      * In the <body> section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
+        * > <h1>Subject Title</h1>
+        * > <h3>Community Name</h3>
+        * >  <h4>Authors</h4>
+    3. Partner B will also push their changes in the Git tab:
+      * **SAVE!** - git will not notice your changes unless you save them!
+      * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
+        *( In the future, it’s a good idea to coordinate what sections you are working on and when changes are being submitted in order to avoid conflicts!
+      * Click **Stage All** next to your unstaged changes
+      * Enter a commit message with something like “editing project HTML”
+      * Click the blue **Commit to Master** button
+      * Click the Push button that appears at the bottom
+3. (A & B) You can both now check to see if your repository is updated by checking the code on github.com, checking out the GitHub Pages link you made, or opening your HTML file on your computer. 
+  * Fill in the link (add your semester and year, replace “project-name” twice, and don’t forget “.html”): https://username(A).github.io/indian-country-_xxxx_/_sites/project-name_/_project-name.html_
+  * You can also open your project's html using your web browser. We recommend checking most of your work using this method. 
+    1. The file should be in your documents folder -> GitHub -> Indian Country -> projects folder -> “project-name” folder -> project-name.html
+    2. You should be able to right click and open this file using your standard browser. This will usually allow you to see local, SAVED changes made to the file immediately.  
+4. You can see the new changes from Partner B are reflected on the GitHub.com repository, but Partner A will still need to **fetch** and **pull** the changes made by partner B to see the changes in their local repository. Partner A should do that now. 
 
-[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]
-(B) Partner B - editing project-name.html
-In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
-Click the Fetch button located at the bottom-right
-If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
-Now, navigate to your newly appeared project-name folder, and click on project-name.html. 
-Notice the <body> section that begins at line 22
-In the <body> section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
-<h1>Subject Title</h1>
-<h3>Community Name</h3>
-<h4>Authors</h4>
-Partner B will also push their changes in the Git tab:
-SAVE! - git will not notice your changes unless you save them!
-Fetch & Pull any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
-In the future, it’s a good idea to coordinate what sections you are working on and when changes are being submitted in order to avoid conflicts!
-click Stage All next to your unstaged changes
-Enter a commit message like “editing project HTML”
-click the blue Commit to Master button
-click the Push button that appears at the bottom
-(A & B) You can check to see if your repository is updated by checking the code on github.com, checking out the GitHub Pages link you made, or opening your HTML file on your computer. 
-Fill in the link (Replace “project-name” twice and don’t forget “.html”): https://username(A).github.io/indian-country-ss20/sites/project-name/project-name.html
-You can get most of the link by going to the online GitHub.com Repository you are working on. Just add:  sites/project-name/project-name.html.
-You can also open your project's html using your web browser. We recommend checking most of your work using this method. 
-The file should be in your documents folder -> GitHub -> Indian Country -> projects folder -> “project-name” folder -> project-name.html
-You should be able to right click and open this file using your standard browser. This will usually allow you to see local, SAVED changes made to the file immediately.  
-You can see the new changes from Partner B are reflected on the GitHub.com repository, but Partner A will still need to fetch and pull the changes made by partner B to see the changes in their local repository. Partner A should do that now. 
-
-Part D - Create a codecademy.com Account (Everybody)
+## _Part D - Create a codecademy.com Account (Everybody)_
 Now that you have a better understanding of the GitHub workflow, we can shift gears to learning how to write in HTML 
-Create an account for codecademy.com 
-Search for the following course in codecademy.com: Introduction to HTML
-Run through the first lesson (16 exercises) of this course
-Feel free to continue the course if you want to learn more!
+1. Create an account for codecademy.com 
+2. Search for the following course in codecademy.com: Introduction to HTML
+  * Run through the first lesson (16 exercises) of this course
+    * Feel free to continue the course if you want to learn more!
 
 
