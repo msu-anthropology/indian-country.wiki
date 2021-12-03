@@ -87,7 +87,7 @@ Now that each of you have a copy of the repository on your computer, you can sta
             * Click the blue **Commit to Master** button
             * Click the Push button that appears at the bottom
     3. (A & B) You can both now check to see if your repository is updated by checking the code on github.com, checking out the GitHub Pages link you made, or by opening your HTML file on your computer. 
-        * Fill in the following link to see what your web page looks like on GitHub Pages (add your semester and year, replace “project-name” twice, and don’t forget “.html”): https://username(A).github.io/indian-country-_xxxx_/_sites/project-name_/_project-name.html_
+        * Fill in the following link to see what your web page looks like on GitHub Pages (add your semester and year, replace “project-name” twice, and don’t forget “.html”): _https://username(A).github.io/indian-country-_xxxx_/_sites/project-name_/_project-name.html_
         * You can also open your project's html using your web browser. We recommend checking most of your work using this method. 
             1. You should be able to find your project file in your documents folder: documents -> GitHub -> Indian Country -> projects folder -> “project-name” folder -> project-name.html
             2. You should be able to right click and open this file using your standard browser. This will usually allow you to see local, SAVED changes made to the file immediately.  
