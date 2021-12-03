@@ -19,16 +19,16 @@ For this project, you and your partner(s) will be creating a code repository tha
     3. (A) Click the green **Add people** button 
     4. (A) Search for your teammate’s GitHub username and add them to your repository.
     5. (B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
-  6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the **collaborator** tab (refresh the page))
+    6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the **collaborator** tab (refresh the page))
 6. (A) The repository owner will then set up GitHub Pages. 
-  1. Go to **Settings** 
-  2. Go to the **pages** tab towards the bottom
-  3. Change the source from _None_ to _main_
-  4. Don’t change anything else, and click the **Save** button. A link should automatically be created for a website showing <u>your</u> forked repository (takes a while to update). It is recommended to put this URL in the description of your repository for easy access. 
+    1. Go to **Settings** 
+    2. Go to the **pages** tab towards the bottom
+    3. Change the source from _None_ to _main_
+    4. Don’t change anything else, and click the **Save** button. A link should automatically be created for a website showing <u>your</u> forked repository (takes a while to update). It is recommended to put this URL in the description of your repository for easy access. 
 7. (A & B) Both Partners should now clone the new repository to their local computer
-  1. Go to the **Code** tab
-  2. Click the green **Code** button and select **Open with GitHub Desktop** 
-  3. Follow any prompts to open GitHub Desktop 
+    1. Go to the **Code** tab
+    2. Click the green **Code** button and select **Open with GitHub Desktop** 
+    3. Follow any prompts to open GitHub Desktop 
 
 ## _Part B - GitHub Desktop (A & B)_
 1. Your GitHub Desktop application should automatically open after opening it with github.com
