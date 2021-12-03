@@ -30,7 +30,7 @@ For this project, you and your partner(s) will be creating a code repository tha
     2. Click the green **Code** button and select **Open with GitHub Desktop** 
     3. Follow any prompts to open GitHub Desktop 
 
-## _Part B - GitHub Desktop (A & B)_
+## _Part B - GitHub Desktop_
 1. Your GitHub Desktop application should automatically open after opening it with github.com
 2. Familiarize yourself with the application
     * **Fetch Origin** - clicking makes sure that you’re working in the most current form of your forked repo – good for avoiding conflicts
@@ -45,39 +45,39 @@ For this project, you and your partner(s) will be creating a code repository tha
 ## _Part C - Workflow in Atom_
 Now that each of you have a copy of the repository on your computer, you can start making changes to the project. These initial steps could be completed by either partner, but to get used to things, only one person should be making changes at a time.
 1. Familiarize yourself with Atom
-  * Notice that the folders and files are the same here as on GitHub.com
-  * Notice the the controls at the bottom right of the application, especially **Fetch** and **Git**. 
+    * Notice that the folders and files are the same here as on GitHub.com
+    * Notice the the controls at the bottom right of the application, especially **Fetch** and **Git**. 
 2. Partners A & B will now take turns creating the necessary folders and files under the **Project** tab in the **sites** folder 
-  * (A) Partner A will start by creating the project folder: 
+  1. (A) Partner A will start by creating the project folder: 
     1. Right click the AA-template folder – select Duplicate 
-      * <u>Do not delete or rename this folder!</u>
+        * <u>Do not delete or rename this folder!</u>
     2. Give the new folder the name of your project (you can make a temporary title and change it later)
-      * Right click on the new folder, select **rename**
-      * No spaces or capital letters (e.g. Tel el-Amarna = tel-el-amarna)
-      * Must press enter after typing in name
+        * Right click on the new folder, select **rename**
+        * No spaces or capital letters (e.g. Tel el-Amarna = tel-el-amarna)
+        * Must press enter after typing in name
     3. Click on your new “_project-name_” folder to open it 
-      * Right click on AA-template.html and rename it to _project-name_.html (the same as the folder name)
-      * Should now have two items within _project-name_.html:
-        * img (folder) & _project-name_.html
-          * The **img** folder has a placeholder image in it. 
+        * Right click on AA-template.html and rename it to _project-name_.html (the same as the folder name)
+        * Should now have two items within _project-name_.html:
+          * img (folder) & _project-name_.html
+            * The **img** folder has a placeholder image in it. 
     4. Now push these changes using the following directions:
-      * open up the git tab at the bottom right of the window
-      * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
-      * click **Stage All** at the top, next to your unstaged changes
-      * Enter a commit message like “creating project folder”
-      * click the blue **Commit to Master** button
-      * click the **Push** button that appears at the bottom
-        * _[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]_
-  * (B) Partner B will now edit project-name.html
+        * open up the git tab at the bottom right of the window
+        * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
+        * click **Stage All** at the top, next to your unstaged changes
+        * Enter a commit message like “creating project folder”
+        * click the blue **Commit to Master** button
+        * click the **Push** button that appears at the bottom
+          * _[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]_
+  2. (B) Partner B will now edit project-name.html
     1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
-      * Click the Fetch button located at the bottom-right
-      * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
+        * Click the Fetch button located at the bottom-right
+        * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
     2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
-      * Notice the <body> section that begins at line 22
-      * In the <body> section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
-        * <code><h1>Subject Title</h1></code>
-        * <code><h3>Community Name</h3></code>
-        * <code><h4>Authors</h4></code>
+        * Notice the <body> section that begins at line 22
+        * In the '<body>' section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
+        * '<h1>Subject Title</h1>'
+        * '<h3>Community Name</h3>'
+        * '<h4>Authors</h4>'
     3. Partner B will also push their changes in the Git tab:
       * **SAVE!** - git will not notice your changes unless you save them!
       * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
