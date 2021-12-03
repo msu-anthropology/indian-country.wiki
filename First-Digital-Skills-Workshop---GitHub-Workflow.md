@@ -1,11 +1,11 @@
 # GitHub Workflow
-For this project, you and your partner(s) will be creating a code repository that is a copy of the main Indian Country repository. Since everyone in the group will be working on the same repository, somebody will have to create and be the owner of that repository. This person will be referred to as Partner A in this worksheet, and will have a few more responsibilities that Partner B(s) will be unable to perform. But don’t worry, everyone will have a chance to code! Tasks specific to Partner A will have an “(A)” in front of them.
+For this project, you and your partner(s) will be creating a code repository that is a copy of the main Indian Country repository. Since everyone in the group will be working on the same repository, somebody will have to create and be the owner of that repository. This person will be referred to as Partner A, and will have a few more responsibilities that Partner B(s) will be unable to perform. But don’t worry, everyone will have a chance to code! Tasks specific to Partner A will have an “(A)” in front of them while Partner B(s) will have an "(A)" in front of them.
 
 ## _Part A - github.com_
 1. Go to [github.com](https://github.com/)
-2. In the search bar at the top-left of the page, enter the name of your repository, which will be something like "**indian-country-ss22**. the last four characters are your semester (Fall(fs) or Spring(ss)), and the year. 
+2. In the search bar at the top-left of the page, enter the name of your repository, which will be something like "**indian-country-ss22**" (the last four characters are your semester (Fall(fs) or Spring(ss)), and the year). 
 3. You should be able to click on the repository name to get to its main page where there are 2 especially important tabs:  
-  * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
+&nbsp* **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
   * **Wiki**: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
     * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country-ss22/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
 4. Fork your repo (**Decide who is partner A and who is(are) partner B**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
