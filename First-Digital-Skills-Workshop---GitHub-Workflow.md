@@ -7,18 +7,18 @@ For this project, you and your partner(s) will be creating a code repository tha
 3. You should be able to click on the repository name to get to its main page where there are 2 especially important tabs:  
 &nbsp * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
     * **Wiki**: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
-      * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country-ss22/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
-4. Fork your repo (**must decide who is partner A and who is(are) partner B at this point**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
+      * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
+4. Fork your repo (**must decide who is Partner A (A) and who is/are partner B (B) at this point**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
     1. (A) In the top right hand corner of the repo, press the Fork button
-    2. This should create a new forked repo named: “(A)username/indian-country-xxxx”
-        * Underneath it will state: forked from msu-anthropology/indian-country-ss20
-          * [_Tip: you can click on this to to get back to the original repo_]
+    2. This should create a new forked repo named: “_(A)username_/indian-country-xxxx_”
+        * Underneath your repo's name, it will state that it was forked from your semester's Indian Country repository. Something like: "forked from msu-anthropology/_indian-country-ss22_"
+          * [_Tip: you can click on this to to get back to your class's repo_]
 5. (A) The repository owner will add any collaborators (give your group members permission to work in the repo)
-  1. (A) Go to **Settings** (_remember only Partner A will have access to settings_]
-  2. (A) Go to the **Manage access** tab 
-  3. (A) Click the green **Add people** button 
-  4. (A) Search for your teammate’s GitHub username and add them to your repository.
-  5. (B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
+    1. (A) Go to **Settings** (_remember only Partner A will have access to settings_]
+    2. (A) Go to the **Manage access** tab 
+    3. (A) Click the green **Add people** button 
+    4. (A) Search for your teammate’s GitHub username and add them to your repository.
+    5. (B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
   6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the **collaborator** tab (refresh the page))
 6. (A) The repository owner will then set up GitHub Pages. 
   1. Go to **Settings** 
