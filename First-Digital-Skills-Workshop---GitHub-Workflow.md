@@ -74,10 +74,10 @@ Now that each of you have a copy of the repository on your computer, you can sta
             * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
         2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
             * Notice the <body> section that begins at line 22
-            * In the '<body>' section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
-            * '<h1>Subject Title</h1>'
-            * '<h3>Community Name</h3>'
-            * '<h4>Authors</h4>'
+            * In the `<body>` section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
+            * `<h1>Subject Title</h1>`
+            * `<h3>Community Name</h3>`
+            * `<h4>Authors</h4>`
     3. Partner B will also push their changes in the Git tab:
       * **SAVE!** - git will not notice your changes unless you save them!
       * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
