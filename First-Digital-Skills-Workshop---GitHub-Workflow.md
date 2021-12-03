@@ -5,7 +5,7 @@ For this project, you and your partner(s) will be creating a code repository tha
 1. Go to [github.com](https://github.com/)
 2. In the search bar at the top-left of the page, enter the name of your repository, which will be something like "**indian-country-ss22**" (the last four characters are your semester (Fall(fs) or Spring(ss)), and the year). 
 3. You should be able to click on the repository name to get to its main page where there are 2 especially important tabs:  
-&nbsp * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
+    * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
     * **Wiki**: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
       * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
 4. Fork your repo (**must decide who is Partner A (A) and who is/are partner B (B) at this point**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
