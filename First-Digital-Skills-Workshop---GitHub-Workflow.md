@@ -48,18 +48,18 @@ Now that each of you have a copy of the repository on your computer, you can sta
     * Notice that the folders and files are the same here as on GitHub.com
     * Notice the the controls at the bottom right of the application, especially **Fetch** and **Git**. 
 2. Partners A & B will now take turns creating the necessary folders and files under the **Project** tab in the **sites** folder 
-  1. (A) Partner A will start by creating the project folder: 
-    1. Right click the AA-template folder – select Duplicate 
-        * <u>Do not delete or rename this folder!</u>
-    2. Give the new folder the name of your project (you can make a temporary title and change it later)
-        * Right click on the new folder, select **rename**
-        * No spaces or capital letters (e.g. Tel el-Amarna = tel-el-amarna)
-        * Must press enter after typing in name
-    3. Click on your new “_project-name_” folder to open it 
-        * Right click on AA-template.html and rename it to _project-name_.html (the same as the folder name)
-        * Should now have two items within _project-name_.html:
-          * img (folder) & _project-name_.html
-            * The **img** folder has a placeholder image in it. 
+    1. (A) Partner A will start by creating the project folder: 
+        1. Right click the AA-template folder – select Duplicate 
+            * <u>Do not delete or rename this folder!</u>
+        2. Give the new folder the name of your project (you can make a temporary title and change it later)
+            * Right click on the new folder, select **rename**
+            * No spaces or capital letters (e.g. Tel el-Amarna = tel-el-amarna)
+            * Must press enter after typing in name
+        3. Click on your new “_project-name_” folder to open it 
+            * Right click on AA-template.html and rename it to _project-name_.html (the same as the folder name)
+            * Should now have two items within _project-name_.html:
+              * img (folder) & _project-name_.html
+                * The **img** folder has a placeholder image in it. 
     4. Now push these changes using the following directions:
         * open up the git tab at the bottom right of the window
         * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
