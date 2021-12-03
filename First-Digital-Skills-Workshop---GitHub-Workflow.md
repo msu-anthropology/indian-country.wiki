@@ -60,24 +60,24 @@ Now that each of you have a copy of the repository on your computer, you can sta
             * Should now have two items within _project-name_.html:
               * img (folder) & _project-name_.html
                 * The **img** folder has a placeholder image in it. 
-    4. Now push these changes using the following directions:
-        * open up the git tab at the bottom right of the window
-        * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
-        * click **Stage All** at the top, next to your unstaged changes
-        * Enter a commit message like “creating project folder”
-        * click the blue **Commit to Master** button
-        * click the **Push** button that appears at the bottom
-          * _[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]_
-  2. (B) Partner B will now edit project-name.html
-    1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
-        * Click the Fetch button located at the bottom-right
-        * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
-    2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
-        * Notice the <body> section that begins at line 22
-        * In the '<body>' section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
-        * '<h1>Subject Title</h1>'
-        * '<h3>Community Name</h3>'
-        * '<h4>Authors</h4>'
+        4. Now push these changes using the following directions:
+            * open up the git tab at the bottom right of the window
+            * Fetch & Pull any changes (there shouldn’t be any since this is the first change to the repo, but it is a good habit to get into. (Pull will not appear this time with no changes to pull)). 
+            * click **Stage All** at the top, next to your unstaged changes
+            * Enter a commit message like “creating project folder”
+            * click the blue **Commit to Master** button
+            * click the **Push** button that appears at the bottom
+              * _[troubleshoot: Try restarting atom & GH Desktop. Put a red sticky note up if this doesn’t work.]_
+    2. (B) Partner B will now edit project-name.html
+        1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
+            * Click the Fetch button located at the bottom-right
+            * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
+        2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
+            * Notice the <body> section that begins at line 22
+            * In the '<body>' section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
+            * '<h1>Subject Title</h1>'
+            * '<h3>Community Name</h3>'
+            * '<h4>Authors</h4>'
     3. Partner B will also push their changes in the Git tab:
       * **SAVE!** - git will not notice your changes unless you save them!
       * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
