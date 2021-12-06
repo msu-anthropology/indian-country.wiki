@@ -67,7 +67,7 @@ With this in mind, and from what you have learned from your codeacademy.com less
     * WARNING – this is generally not considered “best practice” for creating web pages. Additionally, although the text will automatically adjust around the image, there may be a slight space between the lines of text where the image code lives
 * If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
 
-## Description of HTML tags, and their CSS
+## Annotated Description of HTML Imagetags, and their CSS
 * `<figure>`: creates a space on the page where the image and caption can live, and ends with the closing `</figure>` tag. 
   * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible options to put into `style=""`
     * `float=""`: where you want the picture to be (right, left, center)
@@ -84,12 +84,12 @@ With this in mind, and from what you have learned from your codeacademy.com less
     * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
     * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
     * `data-content=""`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
-  *`...</figcaption>`: the text right before the closing `</figcaption>` tag will be the actual text that shows up in the caption of the image that you are placing into the `<figure>` tags. 
+  * `...</figcaption>`: the text right before the closing `</figcaption>` tag will be the actual text that shows up in the caption of the image that you are placing into the `<figure>` tags. 
  
 ## Example of Written Code, and how it Appears on a Web Page.
 The following images show first an example of how some code might be written for an HTML essay like the one you will be writing, and then an image of how the web page appears displaying that code. Notice how the tags and CSS are telling the web page to display the content. Also notice where text that you enter into the code shows up on the web page. Can you find the caption for the image in the code, and see how it is displayed as a pop-over?
 
-![](https://github.com/msu-anthropology/indian-country/blob/master/wiki/code-example.png)
+![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/code-example.png)
 
-![](https://github.com/msu-anthropology/indian-country/blob/master/wiki/code-as-webpage.png)
+![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/code-as-webpage.png)
  
