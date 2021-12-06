@@ -67,7 +67,7 @@ With this in mind, and from what you have learned from your codeacademy.com less
     * WARNING – this is generally not considered “best practice” for creating web pages. Additionally, although the text will automatically adjust around the image, there may be a slight space between the lines of text where the image code lives
 * If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
 
-## Annotated Description of HTML Imagetags, and their CSS
+## Annotated Description of HTML Figure Code for Images and Captions
 * `<figure>`: creates a space on the page where the image and caption can live, and ends with the closing `</figure>` tag. 
   * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible options to put into `style=""`
     * `float=""`: where you want the picture to be (right, left, center)
