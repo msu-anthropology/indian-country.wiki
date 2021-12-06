@@ -68,11 +68,10 @@ With this in mind, and from what you have learned from your codeacademy.com less
 * If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
 
 ## Description of HTML tags, and their CSS
-* `<figure>`: creates a space on the page where the image and caption can live
-  * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible ways to customize an `<img>`:
+* `<figure>`: creates a space on the page where the image and caption can live, and ends with the closing `</figure>` tag. 
+  * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible options to put into `style=""`
     * `float=""`: where you want the picture to be (right, left, center)
     * `width=""`: how much of the page you want your image to take up. It’s easiest to use a percentage, so that the size scales as the window scales, so best to set as 20-40% 
-      *
     * `padding=""`: the number of pixels you want to be put on the sides, above, or below the image to give it room between the text or caption space
       * To make the padding easier to visualize, you can replace `padding` with `padding-right`, `padding-left` or `padding-bottom` to change the pixel space on a particular side of an image. See the wiki online for an example of these
 * `<img>`: creates the space within the `<figure>` tags to put an image.
@@ -80,14 +79,17 @@ With this in mind, and from what you have learned from your codeacademy.com less
   * `width=""`: this denotes the amount of space you want the image to take up within the figure space you previously defined – <u>THIS SHOULD ALWAYS BE 100%</u>
   * If you want to adjust how much space your image and caption are taking, then adjust the width in the `<figure>` tag above. Otherwise, you will be adjusting the width of the image within the figure space you created. e.g. if you put 35%, this would mean that you want the image to take up only 35% of the 20-40% - your photo would only take up 7-14 % of the space.
 * `<figcaption>`: this is where you will type in and style the caption that appears below your image
-  * `<a href=”#”></a>`: this makes the text after `>` and before `</a>` an interactive hyperlink. href refers to the link that you want the tag to take you to, but the # here indicates that it is for something on this page, not another website or page (don't put in your own link here (unless you want to))
-  * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
-  * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
-  * `data-content="......"`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
+  * `<a>...</a>`: this makes the text after `>` and before `</a>` into an interactive hyperlink. The following CSS examples turn this link into a pop-over style bubble of text: 
+    * `href="#"` refers to the link that you want the tag to take you to, but the # here indicates that it is for something on this page, not another website or page (don't put in your own link here (unless you want to))
+    * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
+    * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
+    * `data-content=""`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
+  *`...</figcaption>`: the text right before the closing `</figcaption>` tag will be the actual text that shows up in the caption of the image that you are placing into the `<figure>` tags. 
  
--all of this is within the <a href tag – close it out with >
--any text after <a href…>will be part of the hyperlink so add in </a> to end the hyperlink
-Text after </a> will be regular text – finish the caption text with </figcaption> right after the last word or period.
-</figure> - this ends the entire figure space
+## Example of Written Code, and how it Appears on a Web Page.
+The following images show first an example of how some code might be written for an HTML essay like the one you will be writing, and then an image of how the web page appears displaying that code. Notice how the tags and CSS are telling the web page to display the content. Also notice where text that you enter into the code shows up on the web page. Can you find the caption for the image in the code, and see how it is displayed as a pop-over?
 
+![](https://github.com/msu-anthropology/indian-country/blob/master/wiki/code-example.png)
+
+![](https://github.com/msu-anthropology/indian-country/blob/master/wiki/code-as-webpage.png)
  
