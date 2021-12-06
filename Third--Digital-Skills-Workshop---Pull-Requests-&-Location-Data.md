@@ -14,7 +14,7 @@ Pull requests are how software developers “turn in their work”. It merges th
         * [Troubleshoot: If there are conflicts, don’t worry – work is still turned in and I can go in and try to locate the issues]
 2. The LEADR GA will approve the pull request and merge the repositories 
 
-# Using the Indian Country Google Form to turn in location data (will discuss next class)
+# Using the Indian Country Google Form to turn in location data
 1. You will be invited to add information for your project using a Google Form.
 2. Find the location associated with your project on Google maps
     1. Hold Shift and click on the spot where your site is
