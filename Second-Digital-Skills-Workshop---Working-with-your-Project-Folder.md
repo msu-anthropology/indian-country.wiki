@@ -1,5 +1,5 @@
 # Working with your Project folder in Indian Country
-Now that you have had an introduction to GitHub, GitHub Desktop, and Atom; We can go more into depth on your project folder. Your project folder is where you and your partner(s) will create and edit your digital essay (in HTML), and add images that are referred to your your project file. Don't worry if this sounds complicated. This process is essentially the same as typing an essay in word, you just have to follow a few more rules and be a bit more explicit about telling the computers what it is you want them to do. 
+Now that you have had an introduction to GitHub, GitHub Desktop, and Atom, we can go into more depth on your project folder. Your project folder is where you and your partner(s) will create and edit your digital essay (in HTML), and add images that are referred to your your project file. Don't worry if this sounds complicated. This process is essentially the same as typing an essay in word, you just have to follow a few more rules and be a bit more explicit about telling the machines what it is you want them to do. 
 
 ## _Markup Language_
 HTML is a markup language. It is a way of writing that allows a machine to read what you have written. For instance, if I say I want this word in quotes bolded, "pangolin", you will understand what should be bolded. A computer, however, will have no idea that we want to tell it to do something. A markup language like HTML was created for computers so that they would understand certain commands, like this that we want to tell computers. So, when I give a computer a .html file with the following command: "`<b>pangolin</b>`", it understands that it needs to display "**pangolin**" for that .html file. 
@@ -42,13 +42,32 @@ With this in mind, and from what you have learned from your codeacademy.com less
         * _Remember that the GitHub folder is connected to the internet!  Do not add anything that you don’t want ending up on the internet and do not move this folder’s location – i.e. DO NOT put the GitHub folder onto your desktop!!_
     4. Go back to Atom and make sure the photos are now listed in your img folder
         * _Should see added images in your unstaged changes section in the git tab_
-* Follow this basic layout/code for linking your new photo(s) into your .html page:
+* Follow this basic layout/code for linking your new photo(s) into your .html page (see next section for more details):
 ```
 <figure style="float: right; width: 35%; padding-left: 20px; padding-bottom: 5px;">
-  <img src=”img/site-map.jpg” width=”100%” />
-  <figcaption><a href=”#” rel=”citation” data-toggle=”popover” data-content=”This is where you will put your photo title, attributions, and date accessed that will show up when you click on the blue lettering”>Image 1</a> - “This is the actual photo caption that will appear below the image – should be brief.”</figcaption>
+  <img src=”img/site-map.jpg” width=”100%”>
+  <figcaption>
+    <a href=”#” rel=”citation” data-toggle=”popover” data-content=”POP-OVER TEXT”>CAPTION TEXT</a>
+  </figcaption>
 </figure>
 ```
+### Annotated Description of HTML Figure Code for Images and Captions
+* `<figure>`: creates a space on the page where the image and caption can live, and ends with the closing `</figure>` tag. 
+  * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible options to put into the style quotes:
+    * `float=""`: where you want the picture to be (right, left, center)
+    * `width=""`: how much of the page you want your image to take up. It’s easiest to use a percentage, so that the size scales as the window scales, so best to set as 20-40% 
+    * `padding=""`: the number of pixels you want to be put on the sides, above, or below the image to give it room between the text or caption space
+      * To make the padding easier to visualize, you can replace `padding` with `padding-right`, `padding-left` or `padding-bottom` to change the pixel space on a particular side of an image. See the wiki online for an example of these
+* `<img>`: creates the space within the `<figure>` tags to put an image.
+  * `src=""`: Provides a space for the source of your image – make sure that you indicate the folder your image is placed in (i.e. `img/site-map.jpg` indicates that the image, site-map.jpg, lives in the "img" folder.
+  * `width=""`: this denotes the amount of space you want the image to take up within the figure space you previously defined – <u>THIS SHOULD ALWAYS BE 100%</u>
+  * If you want to adjust how much space your image and caption are taking, then adjust the width in the `<figure>` tag above. Otherwise, you will be adjusting the width of the image within the figure space you created. e.g. if you put 35%, this would mean that you want the image to take up only 35% of the 20-40% that the figure space is taking up. It will look weird, but you can see for yourself and experiment with the code. 
+* `<figcaption>`: this is where you will type in and style the caption that appears below your image
+  * `<a>...</a>`: this makes the text after `>` and before `</a>` into an interactive hyperlink. This will be where you enter the caption for your image. Moreover, however, the following CSS code turn this link into a pop-over style bubble of text: 
+    * `href="#"` refers to the link that you want the tag to take you to, but the # here indicates that it is for something on this page, not another website or page (don't put in your own link here (unless you want to))
+    * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
+    * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
+    * `data-content=""`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
 
 ### Things to Remember When Adding/Linking Your Photos
 * Do not forget to wrap your `<img>` and `<figcaption>` tags in the `<figure>…</figure>` tags – without this you cannot add a caption to your image
@@ -66,25 +85,6 @@ With this in mind, and from what you have learned from your codeacademy.com less
   * It’s possible to put an image inside a paragraph (between or even within sentences) though this is not considered best practice – place cursor where you want the code and hit Enter/Return a few times to give room for the figure and img code then enter those codes
     * WARNING – this is generally not considered “best practice” for creating web pages. Additionally, although the text will automatically adjust around the image, there may be a slight space between the lines of text where the image code lives
 * If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
-
-## Annotated Description of HTML Figure Code for Images and Captions
-* `<figure>`: creates a space on the page where the image and caption can live, and ends with the closing `</figure>` tag. 
-  * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible options to put into `style=""`
-    * `float=""`: where you want the picture to be (right, left, center)
-    * `width=""`: how much of the page you want your image to take up. It’s easiest to use a percentage, so that the size scales as the window scales, so best to set as 20-40% 
-    * `padding=""`: the number of pixels you want to be put on the sides, above, or below the image to give it room between the text or caption space
-      * To make the padding easier to visualize, you can replace `padding` with `padding-right`, `padding-left` or `padding-bottom` to change the pixel space on a particular side of an image. See the wiki online for an example of these
-* `<img>`: creates the space within the `<figure>` tags to put an image.
-  * `src=""`: Provides a space for the source of your image – make sure that you indicate the folder your image is placed in (i.e. `img/site-map.jpg` indicates that the image, site-map.jpg, lives in the "img" folder.
-  * `width=""`: this denotes the amount of space you want the image to take up within the figure space you previously defined – <u>THIS SHOULD ALWAYS BE 100%</u>
-  * If you want to adjust how much space your image and caption are taking, then adjust the width in the `<figure>` tag above. Otherwise, you will be adjusting the width of the image within the figure space you created. e.g. if you put 35%, this would mean that you want the image to take up only 35% of the 20-40% - your photo would only take up 7-14 % of the space.
-* `<figcaption>`: this is where you will type in and style the caption that appears below your image
-  * `<a>...</a>`: this makes the text after `>` and before `</a>` into an interactive hyperlink. The following CSS examples turn this link into a pop-over style bubble of text: 
-    * `href="#"` refers to the link that you want the tag to take you to, but the # here indicates that it is for something on this page, not another website or page (don't put in your own link here (unless you want to))
-    * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
-    * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
-    * `data-content=""`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
-  * `...</figcaption>`: the text right before the closing `</figcaption>` tag will be the actual text that shows up in the caption of the image that you are placing into the `<figure>` tags. 
  
 ## Example of Written Code, and how it Appears on a Web Page.
 The following images show first an example of how some code might be written for an HTML essay like the one you will be writing, and then an image of how the web page appears displaying that code. Notice how the tags and CSS are telling the web page to display the content. Also notice where text that you enter into the code shows up on the web page. Can you find the caption for the image in the code, and see how it is displayed as a pop-over?
