@@ -38,15 +38,56 @@ With this in mind, and from what you have learned from your codeacademy.com less
     2. Open your GitHub img folder in file finder/explorer by going to: Documents ->  GitHub -> indian-country-ss22 -> sites -> project-name -> img 
         * _There is one image that has already been placed there. You can practice with this image or delete it and add your own_
     3. Find your downloaded image (or use the example image) and place it in the image folder for your project which you opened in step 2. You can copy/paste or drag them into your folder, and atom will automatically update telling you an image has been placed in that folder.
-        * _Just a reminder: you are dragging images to the folder on your computer using your file finder/explorer, not Atom
-Remember that the GitHub folder is connected to the internet!  Do not add anything that you don’t want ending up on the internet and do not move this folder’s location – i.e. DO NOT put the GitHub folder onto your desktop!!
-Go back to Atom and make sure the photos are now listed in your img folder
-Should see added images in your unstaged changes section in the git tab
-Follow this basic layout/code for linking your new photo(s) into your .html page:
+        * _Just a reminder: you are dragging images to the folder on your computer using your file finder/explorer, not Atom_
+        * _Remember that the GitHub folder is connected to the internet!  Do not add anything that you don’t want ending up on the internet and do not move this folder’s location – i.e. DO NOT put the GitHub folder onto your desktop!!_
+    4. Go back to Atom and make sure the photos are now listed in your img folder
+        * _Should see added images in your unstaged changes section in the git tab_
+* Follow this basic layout/code for linking your new photo(s) into your .html page:
+```
 <figure style="float: right; width: 35%; padding-left: 20px; padding-bottom: 5px;">
-<img src=”img/site-map.jpg” width=”100%” />
-<figcaption><a href=”#” rel=”citation” data-toggle=”popover”     data-content=”This is where you will put your photo title,     attributions, and date accessed that will show up when you click     on the blue lettering”>Image 1</a> - “This is the actual photo caption that will appear below the image – should be brief.”</figcaption>
+  <img src=”img/site-map.jpg” width=”100%” />
+  <figcaption><a href=”#” rel=”citation” data-toggle=”popover” data-content=”This is where you will put your photo title, attributions, and date accessed that will show up when you click on the blue lettering”>Image 1</a> - “This is the actual photo caption that will appear below the image – should be brief.”</figcaption>
 </figure>
+```
 
 ### Things to Remember When Adding/Linking Your Photos
+* Do not forget to wrap your `<img>` and `<figcaption>` tags in the `<figure>…</figure>` tags – without this you cannot add a caption to your image
+  * An `<img>` tag can exist on its own and present an image, but without the figure tags, all the settings and stylings we have in place will not show up
+* Be sure to follow the exact syntax inside each of the tags
+  * A misplaced comma, semi-colon, or apostrophe can “break” that specific part of the webpage – cause it to not function or appear properly
+* Each photo will need to be styled with inline CSS (styling within the code itself) – the settings for one image may not be appropriate for another image
+  * Inline CSS is any values written inside of the `style=”…”` attribute, which is given for any HTML container. In this project, this will include `<figure>` and `<img>`.
+  * Inline CSS for `<img>` is anything inside of  `style=”…”` attribute, before the closing `/>`  tag
+  * There is no CSS for `<figcaption>` for this project.
+* Order of the image and text matters
+  * If you want your image at the top of the section (in-line with the first sentence) put the `<figure>` and `<img>` text first, even if you want the image on the right. 
+  * If you want the image somewhere in the middle of a section (so, not underneath all the text), put the figure and img codes above the `<p>…</p>` tags where you want the image top to be in-line with the text
+  * If you want your image to be at the bottom of the section below all of the text, put the figure and img codes AFTER the last `<p>…</p>` tags
+  * It’s possible to put an image inside a paragraph (between or even within sentences) though this is not considered best practice – place cursor where you want the code and hit Enter/Return a few times to give room for the figure and img code then enter those codes
+    * WARNING – this is generally not considered “best practice” for creating web pages. Additionally, although the text will automatically adjust around the image, there may be a slight space between the lines of text where the image code lives
+* If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
+
+## Description of HTML tags, and their CSS
+* `<figure>`: creates a space on the page where the image and caption can live
+  * `style=""`: allows you to customize photo using CSS within the HTML (inline CSS). The following examples of CSS are possible ways to customize an `<img>`:
+    * `float=""`: where you want the picture to be (right, left, center)
+    * `width=""`: how much of the page you want your image to take up. It’s easiest to use a percentage, so that the size scales as the window scales, so best to set as 20-40% 
+      *
+    * `padding=""`: the number of pixels you want to be put on the sides, above, or below the image to give it room between the text or caption space
+      * To make the padding easier to visualize, you can replace `padding` with `padding-right`, `padding-left` or `padding-bottom` to change the pixel space on a particular side of an image. See the wiki online for an example of these
+* `<img>`: creates the space within the `<figure>` tags to put an image.
+  * `src=""`: Provides a space for the source of your image – make sure that you indicate the folder your image is placed in (i.e. `img/site-map.jpg` indicates that the image, site-map.jpg, lives in the "img" folder.
+  * `width=""`: this denotes the amount of space you want the image to take up within the figure space you previously defined – <u>THIS SHOULD ALWAYS BE 100%</u>
+  * If you want to adjust how much space your image and caption are taking, then adjust the width in the `<figure>` tag above. Otherwise, you will be adjusting the width of the image within the figure space you created. e.g. if you put 35%, this would mean that you want the image to take up only 35% of the 20-40% - your photo would only take up 7-14 % of the space.
+* `<figcaption>`: this is where you will type in and style the caption that appears below your image
+  * `<a href=”#”></a>`: this makes the text after `>` and before `</a>` an interactive hyperlink. href refers to the link that you want the tag to take you to, but the # here indicates that it is for something on this page, not another website or page (don't put in your own link here (unless you want to))
+  * `rel="citation"`: indicates the relationship between the current document/item and the linked item – in this case a citation. Basically tells the website to treat this code as what we have defined as a "citation". 
+  * `data-toggle="pop-over"`: since we add “popover” after this, it allows you to create a popover or pop-up text box with the photo title and attributions
+  * `data-content="......"`: the text you enter into data-content will appear after clicking on the hyperlink (usually Image #) – you will type in the photo title and attributions here
+ 
+-all of this is within the <a href tag – close it out with >
+-any text after <a href…>will be part of the hyperlink so add in </a> to end the hyperlink
+Text after </a> will be regular text – finish the caption text with </figcaption> right after the last word or period.
+</figure> - this ends the entire figure space
+
  
