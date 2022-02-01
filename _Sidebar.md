@@ -5,8 +5,7 @@
 * [[Handout 2 - Practicing HTML|Second Digital Skills Workshop Working with your Project Folder]]
 * [[Handout 3 - Pull Requests and Submitting Location Data|Third Digital Skills Workshop Pull Requests & Location Data]]
 
-## GitHub (and other software)
-### Using Git to Manage your Content
+## Managing your Repository (GitHub, GitHub Desktop, and Atom)
 * [[Forking a Repository|Forking a Repository]]
 * [[Cloning a Repository|Cloning a Repository]]
 * [[Making Changes Locally|Making Changes Locally]]
@@ -16,6 +15,6 @@
 * [[Daily Workflow for editing your repository|Daily Workflow]]
 * [["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo|"Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo]]
 
-## HTML
+## Creating and Editing your Content with HTML, CSS
 * [[Images with Captions|Images with Captions]]
  * [Example Code Page](https://msu-anthropology.github.io/indian-country/wiki/figure-code.html)
