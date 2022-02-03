@@ -13,6 +13,7 @@
 * [[Cloning a Repository|Cloning a Repository]]
 * [["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo|"Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo]]
 * [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]]
+* [GitHub Documentation](https://docs.github.com/en)
 
 ### Making Local Changes (Atom/GitHub Desktop)
 * [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
@@ -20,6 +21,8 @@
 * [[Commit Local Changes|Commit Local Changes]]
 * [[Sync Clone to Original Repo on GitHub's Servers|Sync Clone to Original Repo on GitHub's Servers]]
 * [[Daily Workflow for editing your repository|Daily Workflow]]
+* [GitHub Desktop Documentation](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop)
+* [Atom Documentation](https://flight-manual.atom.io/)
 
 ## Creating and Editing your Content with HTML, CSS
 * [[Images with Captions|Images with Captions]]
