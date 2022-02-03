@@ -9,13 +9,13 @@
 ## Managing your Repository
 
 ### Working with Repositories on GitHub.com
-* [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
 * [[Forking a Repository|Forking a Repository]]
 * [[Cloning a Repository|Cloning a Repository]]
 * [["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo|"Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo]]
 * [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]]
 
 ### Making Local Changes (Atom/GitHub Desktop)
+* [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
 * [[Making Changes Locally|Making Changes Locally]]
 * [[Commit Local Changes|Commit Local Changes]]
 * [[Sync Clone to Original Repo on GitHub's Servers|Sync Clone to Original Repo on GitHub's Servers]]
