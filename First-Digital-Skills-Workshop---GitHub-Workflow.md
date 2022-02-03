@@ -1,5 +1,5 @@
 # GitHub Workflow
-For this project, you and your partner(s) will be creating a code repository that is a copy of the main Indian Country repository. Since everyone in the group will be working on the same repository, somebody will have to create and be the owner of that repository. This person will be referred to as Partner A, and will have a few more responsibilities that Partner B(s) will be unable to perform. But don’t worry, everyone will have a chance to code! Tasks specific to Partner A will have an “(A)” in front of them while Partner B(s) will have an "(A)" in front of them.
+For this project, you and your partner(s) will be creating a code repository that is a copy of the main Indian Country repository. Since everyone in the group will be working on the same repository, somebody will have to create and be the owner of that repository. This person will be referred to as Partner A, and will have a few more responsibilities that Partner B(s) will be unable to perform. But don’t worry, everyone will have a chance to code! Tasks specific to Partner A will have an “(A)” in front of them while Partner B(s) will have an "(A)" in front of them (You can also run through these handouts by yourself, completing every step).
 
 ## _Part A - github.com_
 1. Go to [github.com](https://github.com/)
