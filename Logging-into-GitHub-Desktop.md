@@ -1,5 +1,5 @@
 ## GitHub Desktop Login
-In order for you to be able to clone a repo, you have to make sure that you are logged into GitHub Desktop. Options for checking this are provided for PC and MAC below. For either PC or MAC, if you see you are signed into your account, then great. If not, then sign into your account.
+In order for you to be able to work in GitHub Desktop, you have to make sure that you are logged in with your GitHub account. Options for checking this are provided for PC and MAC below. For either PC or MAC, if you see you are signed into your account, then great. If not, then sign into your account.
 
 **FOR PC**: 
 1. Press the file button.<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/settings-btn.png)
