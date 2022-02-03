@@ -1,35 +1,29 @@
-Cloning is the process of saving a local copy of your repo to your own local computer, so that you can make changes outside of the internet. A clone is simply a local version of a repo, which means it must be synced periodically with your version on the web. To do this, you must first download and install the [GitHub Desktop program](http://desktop.github.com) and make sure you have set up the program by logging into your account. This tutorial uses screenshots from the PC version of this application, but the majority of the steps should be the same for a Mac. The few steps that are drastically different will include screenshots for Mac.
+# Cloning a Repository
+### Cloning
+"Cloning" is the process of saving a local copy of a repository to your own computer. This allows you to make changes to a repository without having to be on the internet. Changes you make to your clone can be [pushed to the original github.com repository later](https://github.com/msu-anthropology/indian-country/wiki/Daily-Workflow).
+
+To clone a repository to your local computer follow these steps:
+1. Go to the GitHub page for the repository that you want to clone
+2. Press the **Code** button to pull down its drop-down menu <br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/settings-btn.png)
+3. Select **Open with GitHub Desktop**
+    * This may open up a window that asks for permission to launch a program. Grant this permission.
+4. A window in GitHub Desktop should open displaying the repository you are cloning and where it is being cloned to. Press **Clone**. 
+    * The "Local path" for your clone should automatically go to a "GitHub" folder in your documents folder. 
 
 ![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/settings-btn.png)
 
-**FOR PC**: To confirm you have logged into your account, locate the settings area of the application. It is the button that looks like a gear.
+GitHub Desktop should open up with a progress bar letting you know the repository is being cloned. Once the cloning is finished, you should see the cloned repository in your GitHub Desktop Application. From here, you can open up the repository in your text editor by pressing **Open in Atom**.
 
-This will bring up a list of places to go to change various settings. Pick the one that says "Options..."
 
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/options.png)
+![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/settings-btn.png)
 
-Here you find whether or not you are logged into your account. If you see your account, then great, if not, you'll see this view, with the option to "Add Account."
+### GitHub Desktop Login
+In order for you to be able to clone a repo, you have to make sure that you are logged into GitHub Desktop. Options for checking this are provided for PC and MAC below. For either PC or MAC, if you see you are signed into your account, then great. If not, then sign into your account.
 
-Login to your account to complete the process.
+**FOR PC**: 
+1. Press the file button.<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/settings-btn.png)
+2. Select **Options...**<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/options.png)
 
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/mac-preferences.png)
-
-**FOR MAC**:To confirm you have logged into your account, click on "GitHub Desktop" in the Menu Bar at the top of the screen and choose "Preferences..." to open the Preferences window.
-
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/mac-login.png)
-
-Click on the "Accounts" tab, and confirm that you are signed into your account. If you are not, add your credentials and click "Sign In."
-
-![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/clone-btn.png)
-
-To clone, go back to the repo on GitHub in your internet browser and click on the button that looks like a computer monitor with an arrow pointing down into it. This image depicts the top-right of the repo page.
-
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/approve-app.png)
-
-This may open up a window that asks for permission to launch a program. Grant this permission.
-
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/clone-location.png)
-
-This will launch your GitHub desktop application and will ask you where you will like to save the repo. As I said in class, it is best to keep all your cloned repos in a single folder titled GitHub. You can see here that my GitHub folder is inside my Documents folder.
-
-After accepting the location, your clone is now on your computer. You will notice that the application shows the active branch at the top of the window. Please simply leave this setting alone and do not change between branches. This will make things easier for you for the duration of this project. If you do wish to understand how branch changes on a cloned repo work, please come and see me in LEADR.
+**FOR MAC**:
+1. Click on "GitHub Desktop" in the Menu Bar at the top of the screen and choose "Preferences..." to open the Preferences window.<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/mac-preferences.png)
+2. Click on the "Accounts" tab, and confirm that you are signed into your account.<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/mac-login.png)<br><br>
