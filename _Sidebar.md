@@ -1,9 +1,12 @@
 # GitHub Table of Contents
+[Introduction/Getting Started](https://github.com/msu-anthropology/indian-country/wiki)
 
 ## Workshop Handouts
-* [Handout 1 - Learning the GitHub Workflow](https://github.com/msu-anthropology/indian-country/wiki/First-Digital-Skills-Workshop---GitHub-Workflow)
-* [Handout 2 - Practicing HTML](https://github.com/msu-anthropology/indian-country/wiki/Second-Digital-Skills-Workshop---Working-with-your-Project-Folder)
-* [Handout 3 - Pull Requests and Submitting Location Data](https://github.com/msu-anthropology/indian-country/wiki/Third--Digital-Skills-Workshop---Pull-Requests-&-Location-Data)
+[Handout 1 - Learning the GitHub Workflow](https://github.com/msu-anthropology/indian-country/wiki/First-Digital-Skills-Workshop---GitHub-Workflow)
+
+[Handout 2 - Practicing HTML](https://github.com/msu-anthropology/indian-country/wiki/Second-Digital-Skills-Workshop---Working-with-your-Project-Folder)
+
+[Handout 3 - Pull Requests and Submitting Location Data](https://github.com/msu-anthropology/indian-country/wiki/Third--Digital-Skills-Workshop---Pull-Requests-&-Location-Data)
 
 ## Managing your Repository (GitHub, GitHub Desktop, and Atom)
 * [[Forking a Repository|Forking a Repository]]
