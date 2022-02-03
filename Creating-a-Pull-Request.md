@@ -1,4 +1,16 @@
-When you have completed your project, you will need to turn in your work. To do this, you'll need to create a Pull Request that sends your project from your own master branch to the main repo's master branch.
+When you fork a repository, you create a new repository that has a relationship with the original repository. If you want to update your forked repository with changes made to the original repository, or vice-versa, then you will need to create a pull request. Pull requests are also used for the same purposes between branches, which we do not utilize in our classes.
+
+## Creating a Pull Request
+To create a pull request, follow these steps:
+1. Navigate to one of the repositories that you want to create a pull request for
+2. Press the **Pull Request** button<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/pull-request-btn.png)
+3. Press the **New Pull Request** button<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/new-pull-request-btn.png)
+4. Often, you will want to create a pull requests between forks, so select the **compare across forks** text<br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/compare-across-forks.png)
+
+Next you will have to decide which way you want to face the pull request
+
+### Pull Request from your Forked Repository to the Original Repository
+This is how you will "turn in your work". You will create a pull request asking for the changes you made to your forked repository, to be reflected in the original repository. 
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/compare-repos-master.png)
 
