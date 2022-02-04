@@ -12,7 +12,6 @@
 * [[Forking a Repository|Forking a Repository]]
 * [[Cloning a Repository|Cloning a Repository]]
 * [Creating Pull Requests](https://github.com/msu-anthropology/indian-country/wiki/Creating-a-Pull-Request)
-* [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]]
 
 ### Making Local Changes (Atom/GitHub Desktop)
 * [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
