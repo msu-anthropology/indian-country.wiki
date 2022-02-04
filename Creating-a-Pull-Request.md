@@ -9,6 +9,7 @@ To create a pull request, follow these steps:
     * If you have not made any changes to your repo yet, then  this page will appear more blank
     * Your repository and the original repository should automatically be entered as either the base repository or the head repository <br><br>![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/compare-changes.png)
 5. Decide which way you want to face the pull request. The pull request should automatically want to pull your changes onto the original repository, but you can decide to pull changes from either repository onto the other (see sections below).
+    * Essentially, the base will absorb the changes of the head
     * Keep the branches on "main" (unless you have a specific branch in mind)
 6. If you are satisfied with your code, and the direction of the pull, then go ahead and press the **Create pull request** button.
 7. In the new pull request page, enter an appropriate title and description. "Turning in work from x and y" works fine for a description and title, though details are always appreciated. 
