@@ -44,6 +44,6 @@ Since you are the one pulling data onto a repository that you own, you will have
 ## Pull Requests Between branches
 You can also perform pull requests between branches of the same repository, or even between different branches of different repositories. Branches are super useful when you are working on many different aspects of the same project, but for our small project we do not use branches to avoid potential confusion. 
 
-If you do want to perform pull requests between branches, however, then select branches to compare when creating a pull request.
+If you do want to perform pull requests between branches, however, then follow all the steps for a pull request, but select specific branches to compare. If you are performing pull requests between branches of the same repository, then the head repository space will disappear because there is no head repository. In that case you would just be selecting a "base" branch and a "compare" branch. 
 
 ![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/pull-branches.png)
