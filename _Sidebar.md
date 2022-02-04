@@ -11,7 +11,7 @@
 ### Working with Repositories on GitHub.com
 * [[Forking a Repository|Forking a Repository]]
 * [[Cloning a Repository|Cloning a Repository]]
-* [["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo|"Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo]]
+* [Creating Pull Requests](https://github.com/msu-anthropology/indian-country/wiki/Creating-a-Pull-Request)
 * [[Create and Complete a Pull Request on Your Own Repo|Create and Complete a Pull Request on Your Own Repo]]
 
 ### Making Local Changes (Atom/GitHub Desktop)
