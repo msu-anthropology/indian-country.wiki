@@ -15,7 +15,7 @@
 
 ### Making Local Changes (Atom/GitHub Desktop)
 * [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
-* [[Making Changes Locally|Making Changes Locally]]
+* [Making Changes Locally in Atom](https://github.com/msu-anthropology/indian-country/wiki/Making-Changes-Locally-in-Atom)
 * [[Commit Local Changes|Commit Local Changes]]
 * [[Sync Clone to Original Repo on GitHub's Servers|Sync Clone to Original Repo on GitHub's Servers]]
 * [[Daily Workflow for editing your repository|Daily Workflow]]
