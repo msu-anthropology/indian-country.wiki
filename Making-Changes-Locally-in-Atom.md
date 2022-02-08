@@ -1,8 +1,0 @@
-## Introduction
-In order to edit the repository that you have [cloned locally to your machine](https://github.com/msu-anthropology/indian-country/wiki/Cloning-a-Repository), you will have to use a text editor. For this class, we highly recommend using [Atom](https://atom.io/), though there are many good text editors out there. This guide will give you tips on working in Atom, though many of the principles here can be applied to the use of other text editors. If you are looking for a complete workflow on how to work on a GitHub project, then check out the [daily workflow guide](https://github.com/msu-anthropology/indian-country/wiki/Daily-Workflow).
-
-To open any single file (including the .html files we're editing for this project), first you'll need to open the local folder where they are saved. You can do this by either using Windows Explorer (or Finder on Mac) to navigate to the location where you know they are saved, or by right-clicking on the name of the repository in your GitHub program on your computer and choosing "Open in Explorer" (or or control-click and choose "Open in Finder" on Mac).
-
-Then, in that location, simply right-click (or control-click for Mac) on the file and choose the text editor from this options list (at least, Notepad++ adds itself to this list). Or, choose "Open With" on this options list and then pick the text editor.
-
-If you want to view changes as you make them to .html files, simply double-click to open and it should open in your internet browser. As you make changes in the text editor to the file, you can refresh the window or tab of the file in the browser to see the changes immediately.
