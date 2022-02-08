@@ -1,10 +1,3 @@
-## Introduction
-Committing changes that you have made to your project is possible in a number of ways. Perhaps the easiest way to commit changes is by running through the entire workflow in Atom. 
-
-## Using Atom
-
-
-## Using GitHub Desktop
 To commit local changes to your cloned repo, save the files in the text editor and then go to the GitHub application.
 
 ![](https://github.com/msu-anthropology/daea-fs16/blob/master/wiki/selected-repo.png)
