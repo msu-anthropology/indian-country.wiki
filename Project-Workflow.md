@@ -1,6 +1,7 @@
-## Workflow
+## Introduction
+This guide will show you how the entire workflow for this project works, while also providing a smaller scale workflow for making changes in Atom (where you will be doing the vast majority of your work).
 
-### Begin your day:
+### Project Workflow
 
 1. Log into account at GitHub
 1. Navigate to your own forked repo of the course's project ([username]/indian-country)
@@ -12,7 +13,7 @@
 1. Once your own forked repo has been updated, open the GitHub application on your desktop. Confirm you are viewing the indian-country- repo in the application, then click "Fetch origin"
 1. After fetching, your cloned repo on your own computer is up to date. Now you can work on your project.
 
-### End your day, or push your work to your forked repo on the cloud:
+## Workflow for local changes in Atom
 
 1. If you haven't yet committed all your work you've done for the day, do so in the GitHub application on your computer. Confirm you are viewing the indian-country repo in the application, and the "Changes" tab. 
 1. You will see a list of changed files on the left, with a couple text fields below. Give your commit a name ("Summary") and then click "Commit to master."
@@ -20,5 +21,3 @@
 1. If you would like to view your work, use your browser to navigate to the webpage where your work exists. The URL will follow this format:
 	* https://[username].github.io/indian-country/sites/[folder-name]/[file-name].html
 	
-### Turn in your work:
-Follow the directions written at ["Turning in Your Work": Create a Pull Request between Your Forked Repo and the Original Repo](https://github.com/msu-anthropology/indian-country/wiki/"Turning-in-Your-Work"%3A-Create-a-Pull-Request-between-Your-Forked-Repo-and-the-Original-Repo)
