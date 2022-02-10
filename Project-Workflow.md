@@ -1,6 +1,8 @@
 ## Introduction
 This guide will show you how the entire workflow for this project works, while also providing a smaller scale workflow for making changes in Atom (where you will be doing the vast majority of your work).
 
+<iframe src="https://michiganstate-my.sharepoint.com/personal/franc230_msu_edu/_layouts/15/Doc.aspx?sourcedoc={d639e3f7-333f-4a5d-882c-ef4269e52833}&amp;action=embedview&amp;wdAr=1.7777777777777777" width="350px" height="221px" frameborder="0">This is an embedded <a target="_blank" href="https://office.com">Microsoft Office</a> presentation, powered by <a target="_blank" href="https://office.com/webapps">Office</a>.</iframe>
+
 ### Project Workflow
 
 1. Log into account at GitHub
