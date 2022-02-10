@@ -18,7 +18,7 @@
 * [Where are My Projects, Folders, and Files](https://github.com/msu-anthropology/indian-country/wiki/Where-are-the-Projects,-Folders,-and-Files%3F)
 * [GitHub Desktop: Commit Local Changes](https://github.com/msu-anthropology/indian-country/wiki/GitHub-Desktop:-Commit-Local-Changes)
 * [GitHub Desktop: Pushing changes onto github.com](https://github.com/msu-anthropology/indian-country/wiki/GitHub-Desktop:-Sync-Clone-to-Original-Repo-on-GitHub's-Servers)
-* [[Daily Workflow for editing your repository|Daily Workflow]]
+* [Daily Workflow - Avoiding Conflict](https://github.com/msu-anthropology/indian-country/wiki/Daily-Workflow---Avoiding-Conflict)
 
 ## Creating and Editing your Content with HTML, CSS
 * [[Images with Captions|Images with Captions]]
