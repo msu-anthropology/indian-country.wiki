@@ -1,9 +1,8 @@
 ## Introduction
-This guide will show you how the entire workflow for this project works, while also providing a smaller scale workflow for making changes in Atom (where you will be doing the vast majority of your work).
+This guide will summarize how the entire workflow for this project will be completed between the class's repository and an individual group's forked repository from start to finish. This guide provides a big picture view. If you are looking for a smaller view on how to make changes to your specific group's project, check out our [Daily Workflow Guide]()
 
-<iframe src="https://michiganstate-my.sharepoint.com/personal/franc230_msu_edu/_layouts/15/Doc.aspx?sourcedoc={d639e3f7-333f-4a5d-882c-ef4269e52833}&amp;action=embedview&amp;wdAr=1.7777777777777777" width="350px" height="221px" frameborder="0">This is an embedded <a target="_blank" href="https://office.com">Microsoft Office</a> presentation, powered by <a target="_blank" href="https://office.com/webapps">Office</a>.</iframe>
-
-### Project Workflow
+## Project Workflow Diagram
+The gif file below shows the diagram that LEADR uses in class to visualize the steps of our project.
 
 1. Log into account at GitHub
 1. Navigate to your own forked repo of the course's project ([username]/indian-country)
