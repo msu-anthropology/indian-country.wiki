@@ -9,6 +9,7 @@
 ## Managing your Repository
 
 ### Working with Repositories on GitHub.com
+* [Project Workflow](https://github.com/msu-anthropology/indian-country/wiki/Project-Workflow)
 * [[Forking a Repository|Forking a Repository]]
 * [[Cloning a Repository|Cloning a Repository]]
 * [Creating Pull Requests](https://github.com/msu-anthropology/indian-country/wiki/Creating-a-Pull-Request)
