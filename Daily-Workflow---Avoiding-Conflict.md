@@ -4,7 +4,7 @@ When working on your project, you will primarily be making changes to your proje
 ## Daily Workflow
 The majority of the workflow for this project will take place within your project folder. And most of the editing to the files in your project folder can take place in Atom. Following these steps during a work session will allow you to make these changes while also making sure those changes are available for your partner to see. 
 
-![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/new-pull-request-btn.png) ++++++ Add photo
+![](https://github.com/msu-anthropology/indian-country/blob/main/wiki/workflow-diagram.png)
 
 1. **Fetch & Pull**: click the fetch button at the bottom right of the Atom Window. If there are any differences between your repository and the github.com repository, then the fetch button will change into a pull button. Pull those changes onto your computer before you begin working. <br><br>![]() ++++++ ADD PHOTO
 2. **Make Changes**: Edit your HTML page, and photos however you want! <br><br>![]() ++++++
