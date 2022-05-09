@@ -15,7 +15,7 @@
 * [Creating Pull Requests](https://github.com/msu-anthropology/indian-country/wiki/Creating-a-Pull-Request)
 
 ### Making Local Changes (Atom/GitHub Desktop)
-* [Daily Workflow - Avoiding Conflict](https://github.com/msu-anthropology/indian-country/wiki/Daily-Workflow--Avoiding-Conflict)
+* [Daily Workflow & Fixing Conflict](https://github.com/msu-anthropology/indian-country/wiki/Daily-Workflow--Avoiding-Conflict)
 * [Where are My Projects, Folders, and Files?](https://github.com/msu-anthropology/indian-country/wiki/Where-are-the-Projects,-Folders,-and-Files%3F)
 * [Logging into GitHub Desktop](https://github.com/msu-anthropology/indian-country/wiki/Logging-into-GitHub-Desktop)
 * [GitHub Desktop: Commit Local Changes](https://github.com/msu-anthropology/indian-country/wiki/GitHub-Desktop:-Commit-Local-Changes)
