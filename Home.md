@@ -2,7 +2,7 @@
 
 This Wiki covers the basics of using GitHub and HTML to work on a digital project. This information is especially tailored towards MSU students working on LEADR projects, such as Indian Country Mapping projects. If you are just starting your journey into GitHub, check out the steps below. Otherwise, you can use our table of contents to the right to find information on how to use GitHub and HTML.
 
-The latest Indian Country repository is [Indian Country SS22](https://github.com/msu-anthropology/indian-country-ss22).
+The latest Indian Country repository is [Indian Country SS24](https://github.com/msu-anthropology/indian-country-ss24).
 
 ## Getting Started
 * Get a [GitHub Account](https://github.com/)
@@ -18,6 +18,7 @@ The latest Indian Country repository is [Indian Country SS22](https://github.com
 * Another Option: [Sublime Text Editor](https://www.sublimetext.com/)
 
 ## Projects with ties to the Indian Country Code Repository
+* [Indian Country ss24](https://github.com/msu-anthropology/indian-country-ss24)
 * [Indian Country ss22](https://github.com/msu-anthropology/indian-country-ss22)
 * [Indian Country ss20](https://github.com/msu-anthropology/indian-country-ss20)
 * [Indian Country ss19](https://github.com/msu-anthropology/indian-country-ss19)
